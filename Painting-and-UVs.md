@@ -4,11 +4,12 @@
 2. Use masks and symmetry to control coverage, or enable **Also paint** on a supported sculpt brush to color while changing the surface. Use **Color Jitter** to vary hue, saturation, and value by stroke or dab.
 3. For an image stamp, choose **Load paint image…**, open a PNG or JPEG, and drag on the piece to orient and size it. Enable **View → Shading… → Show vertex color** to inspect the result. [Image-driven vertex paint](https://github.com/crisprintsstuff/OxyBrush-Beta/blob/v6.0.0-beta.5.6/docs/rfcs/0067-texture-paint.md#image-driven-vertex-paint)
 
-## Inspect or create UVs
+## Edit UVs
 
-1. Open **Paint → UV view**. Click a chart to highlight it on the model. Turn on **Pick islands** to select from the mesh, or use **Checker** to spot stretching.
-2. On a single-level piece, mark or clear seams in the UV view. Choose **Unwrap and pack…** to preview the checker and packed islands, then Apply when the charts look right.
-3. Turn off **Pick islands** when you are ready to paint. Check the texture and UVs again after changing topology. [UV view and unwrap](https://github.com/crisprintsstuff/OxyBrush-Beta/blob/v6.0.0-beta.5.6/docs/rfcs/0067-texture-paint.md#linked-uv-inspection)
+1. Open **Paint → UV view**. If you do not see the Paint tab, choose **Workspaces** under **Preferences → Appearance → Layout & Scale**. If the UV pane is out of view, widen the window or close a side panel.
+2. Select a visible, single-level mesh with up to 500,000 triangles. Choose **Mark seam** and click interior edges on the 3D model to split the layout along those edges. Use **Clear seam** to remove a mark. Seam marks save with the project.
+3. Click **Unwrap and pack…** to preview the packed islands and the model’s checker pattern. The preview fits the islands into one UV tile. Choose **Apply UV layout** to commit in one Undo step, or **Cancel** to keep the previous layout. Applying a new layout changes where any existing textures appear.
+4. In **Inspect**, click an island in the UV pane to highlight it on the model. Turn on **Pick islands** to select from the model, and **Checker** to spot stretching. Turn both off when you are ready to paint. [UV view and unwrap](https://github.com/crisprintsstuff/OxyBrush-Beta/blob/v6.0.0-beta.5.9/docs/rfcs/0067-texture-paint.md#linked-uv-inspection)
 
 ## Paint with texture layers
 

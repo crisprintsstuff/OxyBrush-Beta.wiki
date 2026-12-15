@@ -1,12 +1,12 @@
 ## Install the beta
 
-Choose a package for your desktop from the 6.0.0-beta.5.6 release. The release also provides `SHA256SUMS.txt`. [Beta.5.6 downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.6)
+Choose a package for your desktop from the 6.0.0-beta.5.9 release. The release also provides `SHA256SUMS.txt`. [Beta.5.9 downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.9)
 
 | System | Install or run |
 | --- | --- |
 | Windows 10 or 11, x64 | Run the `windows-x86_64-setup.exe` and launch **OxyBrush Beta**. For the portable build, unzip it and launch `oxybrush.exe`. |
 | macOS 11 or later, Apple Silicon or Intel | Open the `macos-universal.dmg` and drag OxyBrush into **Applications**. Follow the macOS prompt for the first launch. |
-| Linux, x64 | Install the downloaded Flatpak with `flatpak install --user ./OxyBrush-6.0.0-beta.5.6-linux-x86_64.flatpak` and launch from your app menu. Flathub supplies its runtime. You can also unpack the portable tarball and run `./oxybrush`. |
+| Linux, x64 | Install the downloaded Flatpak with `flatpak install --user ./OxyBrush-6.0.0-beta.5.9-linux-x86_64.flatpak` and launch from your app menu. Flathub supplies its runtime. You can also unpack the portable tarball and run `./oxybrush`. |
 
 Open **About OxyBrush** to verify the version. **Preferences → Updates → Check now** checks your selected channel. Beta uses the Beta channel by default.
 

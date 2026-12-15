@@ -1,3 +1,11 @@
+## What shipped since beta.5.6
+
+| Desktop release | Additions |
+| --- | --- |
+| 6.0.0-beta.5.9 | Editable Live Boolean stacks in `.oxb`, dragging commands between custom menus and the toolbar, and a primitive **Preview tint** toggle. [Release notes and downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.9) |
+| 6.0.0-beta.5.8 | Live Voxel Sculpt with clay, carving, and smoothing, mesh-to-SDF conversion, and brush reset commands. [Release notes and downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.8) |
+| 6.0.0-beta.5.7 | Editable OxyRemesh flow guides, expanded Sculpt Patch review and replay, and **Alpha Mid Value** for raising and carving in one dab. [Release notes and downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.7) |
+
 ## What shipped in 6.0.0-beta.5.6
 
 - Build a work-specific menu, assign a shortcut that opens it at the pointer, and pin commands to the Workspaces toolbar. [Custom Menus and Toolbars](Custom-Menus-and-Toolbars)
@@ -7,9 +15,9 @@
 
 This handbook also covers the features from earlier betas that are in this build. [Feature Index](Feature-Index) · [Full beta.5.6 release notes and downloads](https://github.com/crisprintsstuff/OxyBrush-Beta/releases/tag/v6.0.0-beta.5.6)
 
-## Sculpt Patches after the beta.5.6 tag
+## Sculpt Patches in beta.5.7
 
-Check your version in **About OxyBrush** before following an example that uses these controls. The tagged beta.5.6 download has the shared-checkpoint review and supported surface replay described in [Sculpt Patches](Sculpt-Patches). These follow-ups were developed after the tag:
+Beta.5.7 expanded the shared-checkpoint review and surface replay described in [Sculpt Patches](Sculpt-Patches).
 
 | Change | Development record |
 | --- | --- |
